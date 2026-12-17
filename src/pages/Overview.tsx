@@ -124,13 +124,13 @@ export function Overview() {
               return (
                 <li key={b.id} className="bill-row">
                   <span className="date-tile" aria-hidden="true">
-                    <span className="m">{d.toLocaleDateString("en-US", { month: "short" })}</span>
+                    <span className="m">{d.toLocaleDateString("en-GB", { month: "short" })}</span>
                     <span className="d">{d.getDate()}</span>
                   </span>
                   <div style={{ minWidth: 0 }}>
                     <p className="row-title">{b.name}</p>
                     <p className="row-sub">
-                      {b.autopay ? "Autopay" : "Pay by hand"}, {d.toLocaleDateString("en-US", { month: "short", day: "numeric" })}
+                      {b.autopay ? "Direct Debit" : "Pay by hand"}, {d.toLocaleDateString("en-GB", { month: "short", day: "numeric" })}
                     </p>
                   </div>
                   <span className="num">{fmt(b.amount)}</span>
@@ -157,7 +157,7 @@ export function Overview() {
         </div>
         <ul className="ledger" style={{ borderTop: "1px solid var(--line)" }}>
           {list.slice(0, 7).map((t) => (
-            <LedgerRow key={t.id} t={t} sub={`${new Date(parseDate(t.date)).toLocaleDateString("en-US", { month: "short", day: "numeric" })}${t.memo ? `, ${t.memo}` : ""}`} />
+            <LedgerRow key={t.id} t={t} sub={`${new Date(parseDate(t.date)).toLocaleDateString("en-GB", { month: "short", day: "numeric" })}${t.memo ? `, ${t.memo}` : ""}`} />
           ))}
         </ul>
       </section>

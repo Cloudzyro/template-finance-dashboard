@@ -9,20 +9,20 @@ const money = new Intl.NumberFormat(app.locale, {
 
 const MINUS = "−";
 
-/** $48,215.60, or −$3,482.17 (a true minus sign, so columns line up) */
+/** £48,215.60, or −£3,482.17 (a true minus sign, so columns line up) */
 export function fmt(n: number) {
   return (n < 0 ? MINUS : "") + money.format(Math.abs(n));
 }
 
-/** +$6,400.00 or −$1,248.90 */
+/** +£6,400.00 or −£1,248.90 */
 export function signed(n: number) {
   return (n > 0 ? "+" : n < 0 ? MINUS : "") + money.format(Math.abs(n));
 }
 
-/** $40k, for chart axes */
+/** £40k, for chart axes */
 export function short(n: number) {
   const a = Math.abs(n);
-  const s = a >= 1000 ? `$${Math.round(a / 1000)}k` : `$${a}`;
+  const s = a >= 1000 ? `£${Math.round(a / 1000)}k` : `£${a}`;
   return n < 0 ? `${MINUS}${s}` : s;
 }
 

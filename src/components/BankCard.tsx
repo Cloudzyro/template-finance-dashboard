@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import type { Account } from "../data/finance";
 import { fmt } from "../lib/format";
 
-const kindLabel = { checking: "Checking", savings: "Savings", credit: "Credit card" };
+const kindLabel = { checking: "Current account", savings: "Savings", credit: "Credit card" };
 
 function Chip() {
   return (

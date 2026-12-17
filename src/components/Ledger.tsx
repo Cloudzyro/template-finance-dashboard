@@ -47,7 +47,7 @@ export function LedgerRow({
         )}
       </div>
       <div className="acct-cell acct" title={acct?.name}>
-        {acct ? `${acct.kind === "credit" ? "Card" : acct.kind === "savings" ? "Savings" : "Checking"} ${acct.last4}` : ""}
+        {acct ? `${acct.kind === "credit" ? "Card" : acct.kind === "savings" ? "Savings" : "Current"} ${acct.last4}` : ""}
       </div>
       <div className="amount-cell">
         <Amount value={t.amount} status={t.status} />

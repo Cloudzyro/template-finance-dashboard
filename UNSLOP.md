@@ -19,9 +19,9 @@ None of: gradients, glows, gradient text, emoji, uppercase tracked labels, pill 
 
 ## Direction
 
-- Product: a money overview for a small business (a fictional landscaping company, Greenway Grounds) or a household: balances, cash flow, transactions, budgets and bills
-- Character: steady, plain-spoken, exact to the cent
-- World: the bank statement and the ruled ledger book kept in the truck's glove box, the seasons of outdoor work
+- Product: a money overview for a small business (a fictional Shrewsbury garden and grounds company, Greenway Grounds) or a household: balances, cash flow, transactions, budgets and bills
+- Character: steady, plain-spoken, exact to the penny
+- World: the bank statement and the ruled ledger book kept in the van's glovebox, the seasons of outdoor work
 - Moments: the accounts drawn as their real cards (soft card stock, engraved arcs, a metal chip on the credit card), and the mirrored cash flow chart where the season shows, the current month in cobalt
 - Signature: ledger amounts, signed in mono with a true minus and a filled (cleared) or open (pending) mark, the same on every page
 
@@ -29,7 +29,7 @@ None of: gradients, glows, gradient text, emoji, uppercase tracked labels, pill 
 
 - Spacing: rows on 56px with 8px steps, panels 24px padding (16px on phones), rail links 60 by 56 with 4px gaps
 - Color: the big net figure back to primary text, the sign carries the meaning; amber only for categories at 90 to 99% and ahead of pace, red only over the limit
-- Copy: "In $19,650.00, out $20,911.30" instead of the uneven comparison; net position change now equals the month's net; "All bills, per month"
+- Copy: "In £19,650.00, out £20,911.30" instead of the uneven comparison; net position change now equals the month's net; "All bills, per month"
 - Layout: phones get a 6 month version of the chart at readable size, the chart header stacks, the bills table becomes two-line rows with the due date in the subline and the action below
 - Type and details: unchanged (Plex Sans and Plex Mono, 400 to 600, tabular figures, 8/14/16 radii)
 - Motion: unchanged (one 360ms fade and rise per page, color transitions only, 2px lift on the account cards)

@@ -59,7 +59,7 @@ export function Bills() {
         {b.autopay ? (
           <span className="autopay">
             <RefreshCw size={16} strokeWidth={1.5} aria-hidden="true" />
-            Autopay
+            Direct Debit
           </span>
         ) : (
           <span className="autopay">By hand</span>
@@ -108,7 +108,7 @@ export function Bills() {
                 title={due.map((b) => `${b.name} ${fmt(b.amount)}`).join("\n") || undefined}
               >
                 <span className="strip-month" aria-hidden="true">
-                  {first ? d.toLocaleDateString("en-US", { month: "short" }) : ""}
+                  {first ? d.toLocaleDateString("en-GB", { month: "short" }) : ""}
                 </span>
                 <span aria-hidden="true">{fmtWeekday(d).slice(0, 2)}</span>
                 <span className="n" aria-hidden="true">
@@ -167,7 +167,7 @@ export function Bills() {
           <p className="value num">{fmt(next30Total)}</p>
           <dl>
             <div>
-              <dt>On autopay</dt>
+              <dt>By Direct Debit</dt>
               <dd className="num">{fmt(autopayTotal)}</dd>
             </div>
             <div>
@@ -179,7 +179,7 @@ export function Bills() {
               <dd className="num">{fmt(monthly)}</dd>
             </div>
             <div>
-              <dt>Checking balance</dt>
+              <dt>Current account balance</dt>
               <dd className="num">{fmt(accountById.chk?.balance ?? 0)}</dd>
             </div>
           </dl>

@@ -20,7 +20,7 @@ export function Budgets() {
 
   function save(e: FormEvent<HTMLFormElement>, category: Category) {
     e.preventDefault();
-    const raw = new FormData(e.currentTarget).get("limit")?.toString().replace(/[$,\s]/g, "") ?? "";
+    const raw = new FormData(e.currentTarget).get("limit")?.toString().replace(/[£$,\s]/g, "") ?? "";
     const value = Number(raw);
     if (Number.isFinite(value) && value >= 0) setLimit(category, Math.round(value * 100) / 100);
     setEditing(null);

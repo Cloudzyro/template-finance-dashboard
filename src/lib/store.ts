@@ -6,7 +6,7 @@ import { monthKey, today } from "./format";
 // paid) are kept in this browser with localStorage. Swap these hooks for calls
 // to your own API when you connect real data.
 
-const PREFIX = "fieldbook:";
+const PREFIX = "fieldbook-gb:";
 
 function read<T>(key: string, fallback: T): T {
   try {

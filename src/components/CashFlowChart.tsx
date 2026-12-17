@@ -42,7 +42,7 @@ export function CashFlowChart({ data, compact = false }: { data: Month[]; compac
           <g key={v}>
             <line x1={M.left} x2={W - M.right} y1={y(v)} y2={y(v)} stroke={v === 0 ? "var(--line-strong)" : "var(--grid)"} />
             <text x={M.left - 10} y={y(v) + 4} textAnchor="end">
-              {v === 0 ? "$0" : short(v)}
+              {v === 0 ? "£0" : short(v)}
             </text>
           </g>
         ))}
@@ -140,5 +140,5 @@ export function CashFlowChart({ data, compact = false }: { data: Month[]; compac
 
 function monthName(key: string) {
   const [y, m] = key.split("-").map(Number);
-  return new Date(y, m - 1, 1).toLocaleDateString("en-US", { month: "long", year: "numeric" });
+  return new Date(y, m - 1, 1).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
 }
